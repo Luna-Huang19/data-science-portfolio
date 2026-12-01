@@ -97,6 +97,13 @@ monthly crime counts.
 - **Project repository:** [github.com/Luna-Huang19/data-science-project](https://github.com/Luna-Huang19/data-science-project)
 - **Status:** Completed
 
+## Repositories
+
+- **Assignment 01 — foundations in practice** (Modules 01–06: acquisition, wrangling, EDA,
+  regression, model refinement): [github.com/Luna-Huang19/CISC7204-Assignment01](https://github.com/Luna-Huang19/CISC7204-Assignment01)
+- **Assignment 02 — project** (London housing analysis): [github.com/Luna-Huang19/data-science-project](https://github.com/Luna-Huang19/data-science-project)
+- **This portfolio** (source of the page you are reading): [github.com/Luna-Huang19/data-science-portfolio](https://github.com/Luna-Huang19/data-science-portfolio)
+
 ## Contact
 
 - University of Macau, CISC7204 Data Science and Data Visualization
