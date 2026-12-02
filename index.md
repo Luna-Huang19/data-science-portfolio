@@ -77,7 +77,7 @@ one week of December in one city is a case study, not a law.
 - **Team archive (code, artefacts, report):** available on request — the
   submitted archive contains `run_pipeline.py`, the notebooks, and every figure
   and CSV used above.
-- **Demo video (4 min, pipeline walkthrough):** [watch the member demo](./demo/)
+- **Demo video (3 min 33 s, pipeline walkthrough):** [watch the member demo](./demo/)
 - **Status:** Completed (CISC7204 Semester Project, Class B – Team 02)
 
 ### London Housing Market Analysis (1995 - 2020)
